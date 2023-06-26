@@ -6,6 +6,7 @@ import Arrow from "../images/BackBtn/Arrow.svg";
 
 const BackBtn = () => {
   const { setFilteredArea } = useContext(FilteredAreaContext);
+
   // Hook für die navigation wird in navigate gespeichert
   const navigate = useNavigate();
   //   Funktion, die bei Onclick ausgelöst wird. Dabei wird der globale Context für Area zurückgesetzt, damit der User nicht die vorherige Area Filter aktiv hat
@@ -25,7 +26,7 @@ const BackBtn = () => {
       <div className="search-headline">
         <h2>Search</h2>
       </div>
-      <div className="placeholder"/>
+      <div className="placeholder"></div>
     </div>
   );
 };
